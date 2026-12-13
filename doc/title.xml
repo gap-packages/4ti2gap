@@ -1,0 +1,34 @@
+<TitlePage>
+    <Title>
+      4ti2gap
+    </Title>
+    <Subtitle>
+      &GAP; wraper for 4ti2
+    </Subtitle>
+    <Version>
+      0.0.2
+    </Version>
+    
+    <Author>
+      Alfredo Sánchez-R.-Navarro<Alt Only="LaTeX"><Br/></Alt>
+      <Address>
+	Jerez de La Frontera <Br/>
+      </Address>
+      <Email>alfredo.sanchez@uca.es</Email>
+      <Homepage>www.uca.es</Homepage>
+    </Author>
+    
+    <Author>
+      Pedro A. García-Sánchez<Alt Only="LaTeX"><Br/></Alt>
+      <Address>
+	Departamento de Álgebra,<Br/> Universidad de Granada,<Br/> 18071 Granada, España
+      </Address>
+      <Email>pedro@ugr.es</Email>
+      <Homepage>https://www.ugr.es/local/pedro</Homepage>
+    </Author>
+    
+    <Date>
+      11/03/2015
+    </Date>
+    
+  </TitlePage>

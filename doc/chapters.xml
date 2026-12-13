@@ -1,48 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!-- This is an automatically generated file. -->
-<!DOCTYPE Book SYSTEM "gapdoc.dtd">
-<Book Name="4ti2gap">
-
-  <TitlePage>
-    <Title>
-      4ti2gap
-    </Title>
-    <Subtitle>
-      &GAP; wraper for 4ti2
-    </Subtitle>
-    <Version>
-      0.0.2
-    </Version>
-    
-    <Author>
-      Alfredo Sánchez-R.-Navarro<Alt Only="LaTeX"><Br/></Alt>
-      <Address>
-	Jerez de La Frontera <Br/>
-      </Address>
-      <Email>alfredo.sanchez@uca.es</Email>
-      <Homepage>www.uca.es</Homepage>
-    </Author>
-    
-    <Author>
-      Pedro A. García-Sánchez<Alt Only="LaTeX"><Br/></Alt>
-      <Address>
-	Departamento de Álgebra,<Br/> Universidad de Granada,<Br/> 18071 Granada, España
-      </Address>
-      <Email>pedro@ugr.es</Email>
-      <Homepage>https://www.ugr.es/local/pedro</Homepage>
-    </Author>
-    
-    <Date>
-      11/03/2015
-    </Date>
-    
-  </TitlePage>
-  
-  
-  <TableOfContents/>
-  <Body>
-
     
     <Chapter>
       <Heading>
@@ -231,8 +186,4 @@ rec( zhom := [  ], zinhom := [ [ 0, 3, 1, 7 ], [ 2, 4, 1, 5 ], [ 4, 5, 1, 3 ],
     
 
 
-  </Body>
   
-  
-  <TheIndex/>
-</Book>
