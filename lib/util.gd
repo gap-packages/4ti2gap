@@ -9,7 +9,7 @@
 #! [ <type>, <list>, <type>, <list>, ... ] 
 #! <type> is a text string, with possible values (but these are nor checked): 
 #! "mat", "lat", "sign", "rel", "ub", to
-#! describe (see documentation at http://www.4ti2.de and/or the file 
+#! describe (see documentation at https://4ti2.github.io/ and/or the file 
 #! 4ti2_manual.pdf in 4ti2 installation tree) the contents of each 
 #! matrix, given as a GAP <list>
 #! @Returns true in the case that the input is well formed, false otherwise

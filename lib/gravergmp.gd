@@ -8,7 +8,7 @@
 #! The input argument <A>a</A> is a list with structure: 
 #! [ <type>, <list>, <type>, <list>, ... ] 
 #! <type> is a text string, with possible values: 
-#! "mat", "lat" to describe (see documentation at http://www.4ti2.de) 
+#! "mat", "lat" to describe (see documentation at https://4ti2.github.io/) 
 #! the contents of each matrix, given as a GAP <list>.
 #! @Returns a list with elements of the basis
 #! @Arguments a
