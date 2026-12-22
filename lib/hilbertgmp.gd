@@ -9,7 +9,7 @@
 #! [ <type>, <list>, <type>, <list>, ... ] 
 #! <type> is a text string, with possible values: 
 #! "mat", "lat", "sign", "rel", "ub", to
-#! describe (see documentation at http://www.4ti2.de) the contents of each 
+#! describe (see documentation at https://4ti2.github.io/) the contents of each 
 #! matrix, given as a GAP <list>
 #! @Returns a list with elements of the basis.
 #! @Arguments a
