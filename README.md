@@ -30,14 +30,14 @@ In case you want to use this package with *hpc-gap*, you should append the optio
 
 The library GMP must be installed with the c++ option enabled, and also 4ti2 and GAP should be installed with multiple precision arithmetic enabled.
 
-If you have GMP and 4ti2 installed in your system, you can try to build 4ti2gap in its folder. The following commands will try to find a GMP installed in /usr or /usr/local. (Note that the installation folders for GAP and 4ti2 should be specified with the appropiate options.)
+If you have GMP and 4ti2 installed in your system, you can try to build 4ti2gap in its folder. The following commands will try to find a GMP installed in /usr or /usr/local. (Note that the installation folders for GAP and 4ti2 should be specified with the appropriate options.)
 
 	./configure --with-gaproot=whereyouinstalledgap --with-4ti2=whereyouinstalled4ti2 --with-gmp=yes
 	make
 
-Alternativelly, if GMP is installed in another folder, the value of --with-gmp should be this path of this folder.
+Alternatively, if GMP is installed in another folder, the value of --with-gmp should be the path of this folder.
 
-If you want to use 4ti2gap with GMP, best way to get it working is the following. Compile gmp with
+If you want to use 4ti2gap with GMP, the best way to get it working is the following. Compile gmp with
 
 	./configure --prefix=whereyouwanttoinstallgmp --enable-cxx
 
@@ -56,7 +56,7 @@ In some systems 4ti2 does not find the GNU Linear Programming Kit needed by the 
 
 	...$ ./configure --enable-shared --prefix=whereyouwanttoinstall4ti2 --with-gmp=whereyouinstalledgmp --with-glpk=whereglpkisinstalled
 
-Finally go to 4ti2gap folder and do
+Finally go to the 4ti2gap folder and do
 
 	./autogen.sh
 
@@ -115,7 +115,7 @@ minimize is called in the following way:
 
 - sol is an integer solution to specify a fiber (same format as cost vector),
 
-- the sign are the constraints of the variables (1 o 0 for non-negative and free variable, resp., optional as an empty list [], and the default is all non-negative).
+- the sign are the constraints of the variables (1 or 0 for non-negative and free variable, resp., optional as an empty list [], and the default is all non-negative).
 
 
 ```gap
@@ -271,7 +271,7 @@ If GMP is installed, `GraverBasis4ti2gmp( problem )` uses integer multiple preci
 
 ### ZSolve
 
-zsolve performs the same computations as 4ti2 the command line version. Its input is expressed the same way as GraverBasis4ti2 and HilbertBasis4ti2. The output is a record with the components that gives the explicit description of all solutions (see the 4ti2 manual):
+zsolve performs the same computations as 4ti2 the command line version. Its input is expressed the same way as GraverBasis4ti2 and HilbertBasis4ti2. The output is a record with the components that give the explicit description of all solutions (see the 4ti2 manual):
 
 ```gap
 gap> problem:=["mat",[[0, 0, 0, 0, 0, 3, -4, -1, 2], [0, 0, 0, 0, 1, -1, 1, 0, -1], [0, 0, 0, 1, 2, 0, 0, -1, -2], [0, 0, 1, 0, 1, 0, 0, -1, -1], [0, 1, 2, 0, 0, 0, 0, -1, -2], [1, 0, 2, 0, 0, 0, 0, -2, -1], [-2, 0, -2, 0, 0, 0, 0, 3, 0], [-2, 0, 0, 0, 0, 0, 0, 1, 0], [0, 0, -2, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, -1, 0]], "rel", [[0, 0, 0, 0, 0, 0, -1, -1, -1, -1]], "sign", [[0, 0, 0, 0, 0, 0, 0, 0, 0]]];; ZSolve4ti2(problem);

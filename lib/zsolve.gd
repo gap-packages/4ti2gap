@@ -12,7 +12,7 @@
 #! describe (see documentation at http://www.4ti2.de and/or the file 
 #! 4ti2_manual.pdf in 4ti2 installation tree) the contents of each 
 #! matrix, given as a GAP <list>
-#! @Returns a record with description of all solutions, with the selectors:
+#! @Returns a record with a description of all solutions, with the selectors:
 #! zinhom, zhom, zfree 
 #! @Arguments a
 DeclareGlobalFunction("ZSolve4ti2");
